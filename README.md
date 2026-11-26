@@ -188,3 +188,8 @@ On Windows, use `agent-desktop-windows` instead of `agent-desktop-macos`; on Lin
 ## License
 
 Apache-2.0
+
+
+
+cd D:\all\dsa\local-chatgpt-api
+.\run.bat
